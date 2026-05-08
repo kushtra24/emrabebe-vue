@@ -1,0 +1,56 @@
+@mixin screen() {
+  @media (min-width: 1200px) {
+    @content
+  }
+}
+
+@mixin minTablet() {
+  @media (min-width: 991px){
+    @content
+  }
+}
+
+@mixin desktop() {
+  @media (max-width: 1200px) {
+    @content
+  }
+}
+
+@mixin tablet() {
+  @media (max-width: 991px){
+    @content
+  }
+}
+
+@mixin phone() {
+  @media (max-width: 767px) {
+    @content
+  }
+}
+
+@mixin minPhone() {
+  @media (min-width: 767px){
+    @content
+  }
+}
+
+
+@mixin btn-bg($bg) {
+  background: $bg;
+  &:hover {
+    background: darken($bg,8%);
+    color: lighten($bg, 35%);
+    transition: all 0.3s ease;
+  }
+  &:active {
+    background:darken($bg,25%);
+  }
+}
+
+@mixin flag() {
+  width: 28px;
+  height: 20px;
+  display: inline-block;
+  margin-right: 7px;
+  margin-bottom: -5px;
+}

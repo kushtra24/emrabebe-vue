@@ -1,0 +1,56 @@
+@import "_colors";
+@import "_mixins";
+@import "_fonts";
+
+.btn-brand {
+  color: #fff;
+  background-color: $base-color;
+  border-color: #8fc74a;
+  svg {
+    width: 13px;
+  }
+  @include btn-bg($base-color);
+}
+
+.btn-success {
+  svg {
+    width: 13px;
+  }
+}
+
+.outline-brand {
+  border: 1px solid $base-color;
+  border-radius: 5px;
+  svg {
+    width: 13px;
+  }
+}
+
+.btn-default {
+  color: #fff;
+  background-color: $grey;
+  @include btn-bg($grey);
+  svg {
+    width: 13px;
+  }
+}
+
+.btn-red {
+  background-color: $dark-red;
+  color: #fff;
+  @include btn-bg($dark-red);
+}
+
+.btn-blue {
+  background-color: $blue-c;
+  color: #fff;
+  @include btn-bg($blue-c);
+}
+
+.btn-dark {
+  background-color: $dark-green;
+  color: #fff;
+  @include btn-bg($dark-green);
+}
+
+
